@@ -1,0 +1,8 @@
+[package]
+name = "move-recognition"
+version = "0.1.0"
+edition = "2024"
+description = "Throwaway test: can we recognise moves on the Chessnut Air with our own code?"
+
+[dependencies]
+hidapi = { version = "2.6.7", features = ["macos-shared-device"] }
